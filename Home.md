@@ -1,0 +1,1 @@
+This project explores the basics and advance topics in python. The goal is to create codes that can be as modular and flexible as possible.
